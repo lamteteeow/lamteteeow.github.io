@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:10:33Z",
+  "last_updated": "2026-12-02T14:43:04Z",
   "risk_score": 33,
   "days_since_inversion": 0,
   "current_metrics": {
@@ -8395,6 +8395,10 @@
       },
       {
         "date": "2026-10-01",
+        "value": 0.0
+      },
+      {
+        "date": "2026-11-01",
         "value": 0.0
       }
     ],
