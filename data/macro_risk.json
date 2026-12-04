@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-03T19:09:40Z",
-  "risk_score": 33,
+  "last_updated": "2026-12-04T14:09:11Z",
+  "risk_score": 34,
   "days_since_inversion": 0,
   "current_metrics": {
-    "sahm_rule": 0.0,
-    "yield_curve": 0.21,
+    "sahm_rule": -0.03,
+    "yield_curve": 0.22,
     "buffett_indicator": 0.22657532687586654,
     "lei": -1.2979337166,
-    "credit_spread": 1.56,
-    "unemployment": 4.1,
+    "credit_spread": 1.55,
+    "unemployment": 4.0,
     "cape": 39.41935320301406,
     "consumer_sentiment": 48.0
   },
   "scoring": {
     "yield_curve": {
-      "level": 0.3478,
-      "momentum": 0.299,
+      "level": 0.3423,
+      "momentum": 0.2658,
       "weight": 0.4
     },
     "sahm_rule": {
       "level": 0.0,
-      "momentum": 0.9901,
+      "momentum": 1.4085,
       "weight": 0.15
     },
     "buffett_indicator": {
@@ -35,7 +35,7 @@
     },
     "credit_spread": {
       "level": 0.0,
-      "momentum": 0.0196,
+      "momentum": 0.0131,
       "weight": 0.2
     },
     "cape": {
@@ -2476,8 +2476,8 @@
         "value": 0.19
       },
       {
-        "date": "2026-12-02",
-        "value": 0.21
+        "date": "2026-12-03",
+        "value": 0.22
       }
     ],
     "sahm_rule": [
@@ -5204,6 +5204,10 @@
       {
         "date": "2026-10-01",
         "value": 0.0
+      },
+      {
+        "date": "2026-11-01",
+        "value": -0.03
       }
     ],
     "buffett_indicator": [
@@ -13102,8 +13106,8 @@
         "value": 1.58
       },
       {
-        "date": "2026-12-01",
-        "value": 1.56
+        "date": "2026-12-02",
+        "value": 1.55
       }
     ],
     "unemployment": [
@@ -15830,6 +15834,10 @@
       {
         "date": "2026-10-01",
         "value": 4.1
+      },
+      {
+        "date": "2026-11-01",
+        "value": 4.0
       }
     ],
     "cape": [
