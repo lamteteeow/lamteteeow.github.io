@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T11:48:03Z",
+  "last_updated": "2026-12-18T21:26:59Z",
   "risk_score": 36,
   "days_since_inversion": 0,
   "current_metrics": {
@@ -10,7 +10,7 @@
     "credit_spread": 1.65,
     "unemployment": 4.0,
     "cape": 39.41935320301406,
-    "consumer_sentiment": 48.0
+    "consumer_sentiment": 51.5
   },
   "scoring": {
     "yield_curve": {
@@ -45,7 +45,7 @@
     },
     "consumer_sentiment": {
       "level": 1.0,
-      "momentum": 0.0714,
+      "momentum": 0.0404,
       "weight": 0.05
     }
   },
@@ -25274,6 +25274,10 @@
       {
         "date": "2026-10-01",
         "value": 48.0
+      },
+      {
+        "date": "2026-11-01",
+        "value": 51.5
       }
     ]
   }
