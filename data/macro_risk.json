@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-23T12:54:17Z",
+  "last_updated": "2026-12-23T22:26:17Z",
   "risk_score": 37,
   "days_since_inversion": 0,
   "current_metrics": {
     "sahm_rule": -0.03,
     "yield_curve": 0.17,
-    "buffett_indicator": 0.22657532687586654,
+    "buffett_indicator": 0.22649582497248233,
     "lei": -1.2979337166,
-    "credit_spread": 1.56,
+    "credit_spread": 1.58,
     "unemployment": 4.0,
     "cape": 39.41935320301406,
     "consumer_sentiment": 51.5
@@ -35,7 +35,7 @@
     },
     "credit_spread": {
       "level": 0.0,
-      "momentum": 0.0196,
+      "momentum": 0.0327,
       "weight": 0.2
     },
     "cape": {
@@ -2476,7 +2476,7 @@
         "value": 0.19
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "value": 0.17
       }
     ],
@@ -5673,7 +5673,7 @@
       },
       {
         "date": "2026-07-31",
-        "value": 0.22657532687586654
+        "value": 0.22649582497248233
       }
     ],
     "recession": [
@@ -13106,8 +13106,8 @@
         "value": 1.58
       },
       {
-        "date": "2026-12-21",
-        "value": 1.56
+        "date": "2026-12-22",
+        "value": 1.58
       }
     ],
     "unemployment": [
