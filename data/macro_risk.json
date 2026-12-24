@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-24T12:58:38Z",
-  "risk_score": 37,
+  "last_updated": "2026-12-24T22:21:34Z",
+  "risk_score": 36,
   "days_since_inversion": 0,
   "current_metrics": {
     "sahm_rule": -0.03,
-    "yield_curve": 0.17,
+    "yield_curve": 0.19,
     "buffett_indicator": 0.22649582497248233,
     "lei": -1.2979337166,
     "credit_spread": 1.58,
@@ -14,8 +14,8 @@
   },
   "scoring": {
     "yield_curve": {
-      "level": 0.3698,
-      "momentum": 0.4319,
+      "level": 0.3588,
+      "momentum": 0.3654,
       "weight": 0.4
     },
     "sahm_rule": {
@@ -2476,8 +2476,8 @@
         "value": 0.19
       },
       {
-        "date": "2026-12-23",
-        "value": 0.17
+        "date": "2026-12-24",
+        "value": 0.19
       }
     ],
     "sahm_rule": [
@@ -13106,7 +13106,7 @@
         "value": 1.58
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "value": 1.58
       }
     ],
