@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:06:51Z",
+  "last_updated": "2026-12-31T13:41:32Z",
   "risk_score": 37,
   "days_since_inversion": 0,
   "current_metrics": {
@@ -5211,10 +5211,6 @@
       }
     ],
     "buffett_indicator": [
-      {
-        "date": "2016-12-30",
-        "value": 0.11728144744781901
-      },
       {
         "date": "2017-01-31",
         "value": 0.11819813648114812
